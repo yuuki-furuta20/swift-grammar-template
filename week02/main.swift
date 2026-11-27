@@ -269,3 +269,51 @@ if let score = scoreOf[student] {
     print("名簿にありません")
 }
 // 再テスト
+
+
+
+
+
+
+
+//２週目練習Ⅰ
+let friend = "佐藤みなみ"
+if let score = scoreOf[friend] {
+    print("\(friend)は \(score) 点です")
+} else {
+    print("\(friend)は名簿にありません")
+}
+
+//２週目練習Ⅱ
+let guest = "高橋"
+if let score = scoreOf[guest] {
+    print("\(guest)は \(score) 点です")
+} else {
+    print("\(guest)は名簿にありません")
+}
+
+
+ //２週目練習Ⅲ
+let member = "グエン・アン"
+if let score = scoreOf[member] {
+    print("\(member)は \(score) 点です")
+} else {
+    print("\(member)は名簿にありません")
+}
+
+
+//２週目練習Ⅳ
+let visitors = ["山田一郎","高橋","電子花子"]
+var visitorTotal = 0
+for visitor in visitors {
+    if let score = scoreOf[visitor] {
+        print("\(visitor)は \(score) 点です")
+        visitorTotal += score
+    }
+}
+
+print(visitorTotal)
+// 山田一郎は 91点です
+// 電子花子は 55点です
+// 146
+
