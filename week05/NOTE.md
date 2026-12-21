@@ -44,6 +44,8 @@ enum Grade {
     case pass
     case fail
 }
+
+
   
 enumで列挙型を宣言しcaseで取る値を並べる。
 
@@ -62,6 +64,8 @@ case .pass:
 case .fail:
     print("再試")
 }
+
+
 
 
 
