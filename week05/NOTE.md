@@ -36,7 +36,7 @@ Swiftのenum（列挙型）は、選択肢や状態を名前付きでまとめ�
 
 
 
-//例
+//例 
 enum Grade {
     case good
     case pass
